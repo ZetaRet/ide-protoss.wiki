@@ -1,0 +1,23 @@
+## ProtoSS IDE for Atom  
+
+### Settings:  
+
+Settings allow to customize appearance and toggle key bindings.
+
+Console feature allows tracking changes in editor and its token database, cursor buffer position, current/next/previous token of the same kind.
+Open Developer tools or use keyboard shortcut __CTRL + SHIFT + I__. 
+During console development reload of atom may be required due to debugging overload of memory, shortcut is __CTRL + SHIFT + F5__.  
+
+Breadcrumbs will automatically appear for js files only. You may choose to have them otherwise in order to view count of file lines or absolute path, usually positive for md and json files.  
+
+### Key Bindings:
+
+- __F7__ - locate current token and navigate to next token in editor  
+- __CTRL + F7__ - locate current token and navigate to previous token in editor  
+- __SHIFT + F7__ - locate current token and execute selection from start to end of its buffer position, you may chain selection of tokens to trace them visually  
+- __ALT + F7__ - refresh token database and line count  
+- __CTRL + ALT + F7__ - refresh ProtoSS IDE  
+- __CTRL + SHIFT + F7__ - open json descriptor of current js file  
+- __ALT + SHIFT + F7__ - open md documentation of current js file  
+- __CTRL + SHIFT + ALT + F7__ - access ProtoSS project protossdox.json  
+- __CTRL + SHIFT + F8__ - open all js files of class supers from inheritance in the current hierarchy, requires json descriptor  
