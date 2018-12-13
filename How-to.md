@@ -4,8 +4,8 @@
 
 Settings allow to customize appearance and toggle key bindings.
 
-Console feature allows tracking changes in editor and its token database, cursor buffer position, current/next/previous token of the same kind.
-Open Developer tools or use keyboard shortcut __CTRL + SHIFT + I__. 
+Console feature allows tracking changes in editor and its token database, cursor buffer position, current/next/previous token of the same kind.  
+Open Developer tools or use keyboard shortcut __CTRL + SHIFT + I__.  
 During console development reload of atom may be required due to debugging overload of memory, shortcut is __CTRL + SHIFT + F5__.  
 
 Breadcrumbs will automatically appear for js files only. You may choose to have them otherwise in order to view count of file lines or absolute path, usually positive for md and json files.  
