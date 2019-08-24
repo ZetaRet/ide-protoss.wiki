@@ -21,3 +21,15 @@ Breadcrumbs will automatically appear for js files only. You may choose to have 
 - __ALT + SHIFT + F7__ - open md documentation of current js file  
 - __CTRL + SHIFT + ALT + F7__ - access ProtoSS project protossdox.json  
 - __CTRL + SHIFT + F8__ - open all js files of class supers from inheritance in the current hierarchy, requires json descriptor  
+
+### JSON data format export of file tokens:  
+1. Open __ide-protoss__ settings  
+2. Turn on __Console__  
+3. Open file tab and developer tools [CTRL + SHIFT + I]  
+4. Editor info appears in the console as follows:  
+change editor: FILE_PATH  
+editor tokens:  
+> `Array (XXX)` or `(XXX) [Array(XX)...]`  
+5. Store as global variable by opening a context menu over Array object in the console  
+6. console will assign global variable name using template `tempX` and will output object immediately  
+7. type __JSON.stringify(tempX)__ in console input and hit __ENTER__, tokens will appear as JSON string format, copy-paste for external use  
