@@ -1,0 +1,145 @@
+## Change log:  
+
+__v1.4.5__  
+
+- optimize source  
+- author in package.json  
+
+__v1.4.4__  
+
+- README.md text update  
+
+__v1.4.3__  
+
+- null grammar selector  
+- new grammars (PHP, Python, Java, JSON, XML) and color settings  
+
+__v1.4.2__  
+
+- token loop navigator  
+
+__v1.4.1__  
+
+- maximum tokens per line setting  
+- README.md text update  
+
+__v1.4.0__  
+
+- autoUpdateOnChange setting  
+- auto update tokens on change of text editor setting  
+- extended descriptor support name/license  
+- async tokenizer escape sequence  
+
+__v1.3.2__  
+
+- auto inherit file extension instead of .js  
+
+__v1.3.1__  
+
+- README.md image and text update  
+
+__v1.3.0__  
+
+- ProtoSS README.md Update with welcome notification  
+
+__v1.2.9__  
+
+- menu ProtoSS commands  
+- command ProtoSS dispatcher  
+- settings text format  
+- menu ProtoSS  
+
+__v1.2.8__  
+
+- README.md image update  
+
+__v1.2.7__  
+
+- README.md image update  
+
+__v1.2.6__  
+
+- Active Grammar tooltip  
+- format tooltips  
+
+__v1.2.5__  
+
+- find token case sensitivity  
+
+__v1.2.4__  
+
+- keywords in package.json  
+
+__v1.2.3__  
+
+- text updates  
+
+__v1.2.2__  
+
+- grammar setting  
+
+__v1.2.1__  
+
+- omnipotent mode setting  
+
+__v1.2.0__  
+
+- panel icon set  
+- file stats tooltip on lines click  
+- icon set  
+
+__v1.1.1__  
+
+- package activity  
+- digit grouping  
+
+__v1.1.0__  
+
+- source optimization  
+- UI optimization  
+
+__v1.0.9__  
+
+- tooltips for ProtoSS key bindings, properties, methods  
+- success welcome notification  
+- notifications setting  
+
+__v1.0.8__  
+
+- TokenUtil class  
+- ExternalUtil class  
+- TokenUtil/ExternalUtil to ide-protoss package for external access of methods  
+- scan paths for files in workspace structure  
+- jekyll-theme-slate support  
+- file titles from JSON descriptor  
+
+__v1.0.7__  
+
+- click ProtoSS at breadcrumbs to refresh info of .js file  
+- absolute file location  
+- number of lines  
+- number of tokens  
+- number of tokens  
+- name of package [click to open package json in IDE]  
+- name of json descriptor [click to open json descriptor in IDE]  
+- number of properties INSTANCE-STATIC  
+- number of methods INSTANCE-STATIC  
+- inherit supers [click on each name to open JS ProtoSS Class in IDE]  
+- key bindings and pointer clicks enabled on token utility [Wiki How To](https://github.com/ZetaRet/ide-protoss/wiki/How-to)  
+- protoss* snippets part of the package snippets.cson  
+
+__v1.0.6__  
+
+- class JSON descriptor support  
+- protossdox.json support  
+- atom project support  
+
+__v1.0.5__  
+
+- font size setting  
+
+__v1.0.4__  
+
+- breadcrumbs settings  
+- console settings  
+- textColor settings  
