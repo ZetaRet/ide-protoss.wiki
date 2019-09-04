@@ -17,10 +17,10 @@ Breadcrumbs will automatically appear for supported files only. You may choose t
 - __SHIFT + F7__ - locate current token and execute selection from start to end of its buffer position, you may chain selection of tokens to trace them visually  
 - __ALT + F7__ - refresh token database and line count  
 - __CTRL + ALT + F7__ - refresh ProtoSS IDE  
-- __CTRL + SHIFT + F7__ - open JSON descriptor of current JS file  
-- __ALT + SHIFT + F7__ - open MD documentation of current JS file  
+- __CTRL + SHIFT + F7__ - open JSON descriptor of current file  
+- __ALT + SHIFT + F7__ - open MD documentation of current file  
 - __CTRL + SHIFT + ALT + F7__ - access ProtoSS project protossdox.json  
-- __CTRL + SHIFT + F8__ - open all JS files of class supers from inheritance in the current hierarchy, requires JSON descriptor  
+- __CTRL + SHIFT + F8__ - open all files of class supers from inheritance in the current hierarchy, requires JSON descriptor  
 
 ### JSON data format export of file tokens:  
 1. Open __ide-protoss__ settings  
