@@ -1,9 +1,13 @@
 ## Change log:  
 
+__v1.4.7__  
+
+- async token optimization  
+
 __v1.4.6__  
 
-- keywords
-- description of package
+- keywords  
+- description of package  
 
 __v1.4.5__  
 
