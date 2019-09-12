@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.4.8__  
+
+- register ProtoSS commands  
+
 __v1.4.7__  
 
 - async token optimization  
