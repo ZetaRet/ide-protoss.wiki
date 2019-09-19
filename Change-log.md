@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.4.9__  
+
+- try catches in loaded JSON files  
+
 __v1.4.8__  
 
 - register ProtoSS commands  
