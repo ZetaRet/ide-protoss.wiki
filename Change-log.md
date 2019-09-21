@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.5.0__  
+
+- protected properties and methods view in info panel  
+
 __v1.4.9__  
 
 - try catches in loaded JSON files  
