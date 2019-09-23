@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.5.1__  
+
+- notification counter and once setting  
+
 __v1.5.0__  
 
 - protected properties and methods view in info panel  
