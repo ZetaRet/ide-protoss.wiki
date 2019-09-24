@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.5.2__  
+
+- documentation and descriptor path anchor to project path  
+
 __v1.5.1__  
 
 - notification counter and once setting  
