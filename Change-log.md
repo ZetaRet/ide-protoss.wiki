@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.5.3__  
+
+- inheritance path detects documentation or descriptor  
+
 __v1.5.2__  
 
 - documentation and descriptor path anchor to project path  
