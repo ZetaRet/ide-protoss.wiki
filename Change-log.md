@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.5.4__  
+
+- path resolver using system separator  
+
 __v1.5.3__  
 
 - inheritance path detects documentation or descriptor  
