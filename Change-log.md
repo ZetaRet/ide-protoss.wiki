@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.5.5__  
+
+- split panel setting on two lines  
+
 __v1.5.4__  
 
 - path resolver using system separator  
