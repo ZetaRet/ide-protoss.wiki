@@ -20,6 +20,7 @@ Breadcrumbs will automatically appear for supported files only. You may choose t
 - `CTRL` + `SHIFT` + `F7` - open JSON descriptor of current file  
 - `ALT` + `SHIFT` + `F7` - open MD documentation of current file  
 - `CTRL` + `SHIFT` + `ALT` + `F7` - access ProtoSS project protossdox.json  
+- `F8` - resolve token  
 - `CTRL` + `SHIFT` + `F8` - open all files of class supers from inheritance in the current hierarchy, requires JSON descriptor  
 
 ### JSON data format export of file tokens:  
