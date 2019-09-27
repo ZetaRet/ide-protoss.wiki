@@ -1,5 +1,12 @@
 ## Change log:  
 
+__v1.6.0__  
+
+- optimize source  
+- package loads as additional modules  
+- new `token resolve` using `F8` or menu command  
+- token resolves path to a file based on active editor path, use with require  
+
 __v1.5.5__  
 
 - split panel setting on two lines  
