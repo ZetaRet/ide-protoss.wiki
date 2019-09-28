@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.6.4__  
+
+- optimize source, editor paths and `autocomplete`  
+
 __v1.6.3__  
 
 - `autocomplete-data.js` external provider  
