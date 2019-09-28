@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.6.3__  
+
+- `autocomplete-data.js` external provider  
+
 __v1.6.2__  
 
 - JS reserved words, functions and classes added in `auto-complete`  
