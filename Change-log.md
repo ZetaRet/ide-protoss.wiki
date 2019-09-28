@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.6.1__  
+
+- `auto-complete` service provider and setting  
+
 __v1.6.0__  
 
 - optimize source  
