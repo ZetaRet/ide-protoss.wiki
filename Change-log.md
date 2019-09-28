@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.6.2__  
+
+- JS reserved words, functions and classes added in `auto-complete`  
+
 __v1.6.1__  
 
 - `auto-complete` service provider and setting  
