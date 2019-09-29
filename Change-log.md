@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.6.7__  
+
+- `context menu` added in text editor  
+
 __v1.6.6__  
 
 - `protossdox.json` lookup setting added  
