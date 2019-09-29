@@ -16,12 +16,13 @@ Breadcrumbs will automatically appear for supported files only. You may choose t
 - `CTRL` + `F7` - locate current token and navigate to previous token in editor  
 - `SHIFT` + `F7` - locate current token and execute selection from start to end of its buffer position, you may chain selection of tokens to trace them visually  
 - `ALT` + `F7` - refresh token database and line count  
-- `CTRL` + `ALT` + `F7` - refresh ProtoSS IDE  
-- `CTRL` + `SHIFT` + `F7` - open JSON descriptor of current file  
-- `ALT` + `SHIFT` + `F7` - open MD documentation of current file  
-- `CTRL` + `SHIFT` + `ALT` + `F7` - access ProtoSS project protossdox.json  
+- `CTRL` + `ALT` + `F7` - refresh `ProtoSS IDE`  
+- `CTRL` + `SHIFT` + `F7` - open `JSON` descriptor of current file  
+- `ALT` + `SHIFT` + `F7` - open `MD` documentation of current file  
+- `CTRL` + `SHIFT` + `ALT` + `F7` - access ProtoSS project `protossdox.json`  
 - `F8` - resolve token  
-- `CTRL` + `SHIFT` + `F8` - open all files of class supers from inheritance in the current hierarchy, requires JSON descriptor  
+- `ALT` + `F8` - open in explorer resolved token  
+- `CTRL` + `SHIFT` + `F8` - open all files of class supers from inheritance in the current hierarchy, requires `JSON` descriptor  
 
 ### Token resolve:  
 
