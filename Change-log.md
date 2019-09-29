@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.6.5__  
+
+- `ALT`+`F8` opens resolved token from electron shell in explorer  
+- `autocomplete` support in `TypeScript` and `HTML`, new words added  
+
 __v1.6.4__  
 
 - optimize source, editor paths and `autocomplete`  
