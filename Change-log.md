@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.6.9__  
+
+- `autocomplete-data.js` update  
+
 __v1.6.8__  
 
 - `autocomplete` merged dictionary function with external modules  
@@ -29,7 +33,7 @@ __v1.6.3__
 
 __v1.6.2__  
 
-- JS reserved words, functions and classes added in `auto-complete`  
+- `JS` reserved words, functions and classes added in `auto-complete`  
 
 __v1.6.1__  
 
