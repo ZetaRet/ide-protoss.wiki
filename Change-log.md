@@ -1,5 +1,11 @@
 ## Change log:  
 
+__v1.6.8__  
+
+- `autocomplete` merged dictionary function with external modules  
+- all providers lock by grammar name and match fuzzy RegExp pattern  
+- additional data, labels and lockers  
+
 __v1.6.7__  
 
 - `context menu` added in text editor  
