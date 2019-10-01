@@ -1,5 +1,11 @@
 ## Change log:  
 
+__v1.7.0__  
+
+- `autocomplete` file provider browses only inside project paths  
+- `file` provider prefix extends more path breakers  
+- `async` provider reads current source file descriptor `JSON` and suggests properties and methods with descriptions  
+
 __v1.6.9__  
 
 - `autocomplete-data.js` update  
