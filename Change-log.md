@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.7.1__  
+
+- optimize source  
+- load the entire ProtoSS inheritance tree in `autocomplete` async provider  
+
 __v1.7.0__  
 
 - `autocomplete` file provider browses only inside project paths  
