@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.7.4__  
+
+- resolve `supername` in token utility  
+
 __v1.7.3__  
 
 - duplicate check in `async` provider  
