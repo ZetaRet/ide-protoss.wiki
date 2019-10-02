@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.7.3__  
+
+- duplicate check in `async` provider  
+
 __v1.7.2__  
 
 - `Extend descriptors` setting  
