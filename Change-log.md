@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.7.2__  
+
+- `Extend descriptors` setting  
+- `imports` in `async` provider  
+
 __v1.7.1__  
 
 - optimize source  
