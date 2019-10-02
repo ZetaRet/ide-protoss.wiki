@@ -41,8 +41,7 @@ var mod = require(appjson.indexPath || './../protoss-nodejs-basic/index.js');
 ...
 ```
 
-
-- `resolve supername` is __pending__, based on ProtoSS project descriptors and package namespace  
+- `resolve supername` based on ProtoSS project descriptors and package namespace  
 - `open declaration` is __pending__, based on file scope definitions  
 - `resolve graph` is __pending__, based on computed hierarchy, detected modules and instances  
 
