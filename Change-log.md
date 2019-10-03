@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.7.5__  
+
+- optimize `readers.js`  
+- resolve token `supername` from unknown locations in the project, open folders in explorer  
+
 __v1.7.4__  
 
 - resolve `supername` in token utility  
