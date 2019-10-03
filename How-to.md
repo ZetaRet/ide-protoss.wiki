@@ -26,8 +26,8 @@ Breadcrumbs will automatically appear for supported files only. You may choose t
 
 ### Token resolve:  
 
-Activated by key, command or menu, will resolve current cursor token depending on implementation using a predefined order.  
-- `resolve file path` from simple tokens like strings - merges active editor path with the value of token, checks file for existence and opens it. Use with `require`  
+Activated by key, command or menu, will resolve current cursor token depending on implementation using a predefined order. Works with simple tokens like strings, comments, use token trace `SHIFT`+`F7`.  
+- `resolve file path` - merges active editor path with the value of token, checks file for existence and opens it. Use with `require`  
   - resolve on `stats.json` or `xserverModule` string value will open the file  
   - resolving `require` function with prefix parameter is allowed on string  
 
