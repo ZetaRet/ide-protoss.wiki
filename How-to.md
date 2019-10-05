@@ -55,7 +55,11 @@ editor tokens:
 > `Array (XXX)` or `(XXX) [Array(XX)...]`  
 
 5. Store as global variable by opening a context menu over Array object in the console  
-6. console will assign global variable name using template `tempX` and will output object immediately  
+6. console will assign global variable name using template `tempX` and will output object immediately, or use:  
+```
+var ideprotoss = atom.packages.activePackages['ide-protoss'];
+var temp0 = ideprotoss.TokenUtil.getActiveTokens();
+```
 7. type __JSON.stringify(tempX)__ in console input and hit `ENTER`, tokens will appear as JSON string format, copy-paste for external use  
 
 ### Advanced text editing  
