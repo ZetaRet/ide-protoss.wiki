@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.7.7__  
+
+- update titles and notifications  
+
 __v1.7.6__  
 
 - optimize UI and source  
