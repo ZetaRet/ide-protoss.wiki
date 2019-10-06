@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.7.6__  
+
+- optimize UI and source  
+- open ProtoSS projects with `protossdox.json` from context menu in `Atom Project Tree`  
+
 __v1.7.5__  
 
 - optimize `readers.js`  
