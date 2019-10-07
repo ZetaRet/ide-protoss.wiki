@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.7.8__  
+
+- auto complete of `supername` setting  
+
 __v1.7.7__  
 
 - update titles and notifications  
