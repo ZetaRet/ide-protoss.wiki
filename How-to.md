@@ -66,3 +66,14 @@ var temp0 = ideprotoss.TokenUtil.getActiveTokens();
 `Plain text` and `Markdown` format files use simple grammar colors and tokens. You can change grammar per file `CTRL` + `SHIFT` + `L` and refresh `ProtoSS IDE` (`CTRL` + `ALT` + `F7` or `Click` on ProtoSS icon button). Omnipotent mode must be enabled in ProtoSS package settings to work on any file extension.  
 If you choose your own grammar, including __Auto__ grammar in `ProtoSS settings`, the file will be colorized and tokenized automatically.  
 If you enforce specific grammar for tokenization purposes from `ProtoSS settings` (`TypeScript` is the best known for text, due to its whitespace understanding), will be able to navigate with `F7` key combination and move from token to token by word.  
+
+### Auto-complete:  
+
+Fuzzy search implemented by default, JavaScript/TypeScript/HTML reserved words/global functions/native classes suggestions:  
+![Auto-complete search](https://raw.githubusercontent.com/ZetaRet/atom.io-packages/master/images/autocomplete_search.png)  
+
+![Auto-complete word](https://github.com/ZetaRet/atom.io-packages/blob/master/images/autocomplete_word.png)  
+File and Directory listing:  
+![Auto-complete file](https://raw.githubusercontent.com/ZetaRet/atom.io-packages/master/images/autocomplete_file_dir.png)  
+ProtoSS hierarchy based on JSON descriptors, properties/methods, inherits/imports:
+![Auto-complete supername](https://github.com/ZetaRet/atom.io-packages/blob/master/images/autocomplete_search_supername.png)  
