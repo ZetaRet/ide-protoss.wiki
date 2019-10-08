@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.7.9__  
+
+- auto complete of `supername` is sorted by property/method `keyname` match, and then `namespace`  
+
 __v1.7.8__  
 
 - auto complete of `supername` setting  
