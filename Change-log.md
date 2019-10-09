@@ -1,5 +1,12 @@
 ## Change log:  
 
+__v1.8.0__  
+
+- auto complete of `Array` methods added  
+- build ProtoSS project based on all `protossdox.json` from `Atom Project` panel  
+- build project commands, menu and keymap `CTRL`+`SHIFT`+`ALT`+`F8`  
+- inherits support after building project, resolves supers from another `namespace`  
+
 __v1.7.9__  
 
 - auto complete of `supername` is sorted by property/method `keyname` match, and then `namespace`  
