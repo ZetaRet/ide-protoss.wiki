@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.8.3__  
+
+- auto build project setting  
+- guess resolved path name in project by closest `namespace` in case of no file existence  
+
 __v1.8.2__  
 
 - system separators in paths of build project and another `namespace`  
