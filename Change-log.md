@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.8.1__  
+
+- auto complete support after building project of inherits/imports  
+- additional `F8` resolve token cases after building project based on `supername`  
+
 __v1.8.0__  
 
 - auto complete of `Array` methods added  
