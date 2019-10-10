@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.8.2__  
+
+- system separators in paths of build project and another `namespace`  
+
 __v1.8.1__  
 
 - auto complete support after building project of inherits/imports  
