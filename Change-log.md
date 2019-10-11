@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.8.4__  
+
+- implemented unbound `protossdox.json`, project folder space marked with `"bind": false` will not be included in project paths upon building, and will remain detected  
+
 __v1.8.3__  
 
 - auto build project setting  
