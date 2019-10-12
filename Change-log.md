@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.8.6__  
+
+- optimize source & UI  
+
 __v1.8.5__  
 
 - improve guess accuracy of `F8` resolve token, including cursor match within token  
