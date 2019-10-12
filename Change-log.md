@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.8.5__  
+
+- improve guess accuracy of `F8` resolve token, including cursor match within token  
+
 __v1.8.4__  
 
 - implemented unbound `protossdox.json`, project folder space marked with `"bind": false` will not be included in project paths upon building, and will remain detected  
