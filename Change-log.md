@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.8.7__  
+
+- `console.log` in `ide-protoss` catch cases, use with `Console` setting to trace issues during development, including JSON parse failure  
+- additional `F8` resolve token cases, including `namespace` and `hyperlink` (resolve in shell to open in external browser)  
+
 __v1.8.6__  
 
 - optimize source & UI  
@@ -53,7 +58,7 @@ __v1.7.6__
 __v1.7.5__  
 
 - optimize `readers.js`  
-- resolve token `supername` from unknown locations in the project, open folders in explorer  
+- resolve token `supername` from unknown locations in the project, open folders in file explorer  
 
 __v1.7.4__  
 
@@ -99,7 +104,7 @@ __v1.6.6__
 
 __v1.6.5__  
 
-- `ALT`+`F8` opens resolved token from electron shell in explorer  
+- `ALT`+`F8` opens resolved token from electron shell in file explorer  
 - `autocomplete` support in `TypeScript` and `HTML`, new words added  
 
 __v1.6.4__  
