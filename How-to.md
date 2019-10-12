@@ -21,8 +21,9 @@ Breadcrumbs will automatically appear for supported files only. You may choose t
 - `ALT` + `SHIFT` + `F7` - open `MD` documentation of current file  
 - `CTRL` + `SHIFT` + `ALT` + `F7` - access ProtoSS project `protossdox.json`  
 - `F8` - resolve token  
-- `ALT` + `F8` - open in explorer resolved token  
+- `ALT` + `F8` - resolve token in file explorer  
 - `CTRL` + `SHIFT` + `F8` - open all files of class supers from inheritance in the current hierarchy, requires `JSON` descriptor  
+- `CTRL` + `SHIFT` + `ALT` + `F8` - build project  
 
 ### Token resolve:  
 
