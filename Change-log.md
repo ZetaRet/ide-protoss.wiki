@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.8.8__  
+
+- use `Ignored Names` from core settings during project scan  
+- `supername` and `hyperlink` refined in `F8` resolve token cases  
+
 __v1.8.7__  
 
 - `console.log` in `ide-protoss` catch cases, use with `Console` setting to trace issues during development, including JSON parse failure  
