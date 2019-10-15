@@ -1,5 +1,7 @@
 ## ProtoSS IDE for Atom  
 
+[![Zeta Ret ProtoSS Atom IDE](https://raw.githubusercontent.com/ZetaRet/atom.io-packages/master/images/atom-ide-protoss-bar-br.png)](https://atom.io/packages/ide-protoss)
+
 ### Settings:  
 
 Settings allow to customize appearance and toggle key bindings.  
@@ -27,7 +29,8 @@ Breadcrumbs will automatically appear for supported files only. You may choose t
 
 ### Token resolve:  
 
-Activated by key, command or menu, will resolve current cursor token depending on implementation using a predefined order. Works with simple tokens like strings, comments, use token trace `SHIFT`+`F7`.  
+Activated by key, command or menu, will resolve current cursor token depending on implementation using a predefined order. Works with simple tokens like strings, comments, use token trace `SHIFT`+`F7`. Tokens will be broken in parts to detect in-between states i.e. JSON descriptors as `String`.  
+- `resolve hyperlink` - open `http` or `https` link from within Atom in Electron instance or default system browser as external  
 - `resolve file path` - merges active editor path with the value of token, checks file for existence and opens it. Use with `require`  
   - resolve on `stats.json` or `xserverModule` string value will open the file  
   - resolving `require` function with prefix parameter is allowed on string  
