@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.8.9__  
+
+- `multityping` support in resolve `supername` by token, pipe separator `|`  
+
 __v1.8.8__  
 
 - use `Ignored Names` from core settings during project scan  
