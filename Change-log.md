@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.9.0__  
+
+- automatic extension detection based on `protossdox.json` `"ext":[...]` definition, use with extended descriptors  
+- `F8` resolves `supername` from unknown file extension using ProtoSS project `ext` list  
+
 __v1.8.9__  
 
 - `multityping` support in resolve `supername` by token, pipe separator `|`  
