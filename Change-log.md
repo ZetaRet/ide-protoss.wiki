@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.9.2__  
+
+- `push notification` optimization  
+
 __v1.9.1__  
 
 - `F8` guesses rotational filenames, if current editor is the same or `protossdox.json` auto `ext` array is provided or another `namespace` is built  
