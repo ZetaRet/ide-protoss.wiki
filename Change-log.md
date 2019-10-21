@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.9.1__  
+
+- `F8` guesses rotational filenames, if current editor is the same or `protossdox.json` auto `ext` array is provided or another `namespace` is built  
+- ProtoSS project build list stacks no `namespace` occurrences by name  
+
 __v1.9.0__  
 
 - automatic extension detection based on `protossdox.json` `"ext":[...]` definition, use with extended descriptors  
