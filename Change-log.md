@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.9.3__  
+
+- `auto-complete` of `String` methods  
+
 __v1.9.2__  
 
 - `push notification` optimization  
