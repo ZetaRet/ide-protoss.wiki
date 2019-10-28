@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.9.4__  
+
+- `auto-complete` of `Math` methods  
+- exclude circular JSON of self in `auto-complete` mode  
+
 __v1.9.3__  
 
 - `auto-complete` of `String` methods  
