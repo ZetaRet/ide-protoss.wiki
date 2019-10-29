@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.9.7__  
+
+- `autocomplete-providers` source optimization  
+
 __v1.9.6__  
 
 - `auto-complete` of `Date` methods  
