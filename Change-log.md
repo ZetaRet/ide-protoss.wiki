@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.9.6__  
+
+- `auto-complete` of `Date` methods  
+
 __v1.9.5__  
 
 - `auto-complete` implements sorter in words and hierarchy [exact match, pattern index]  
