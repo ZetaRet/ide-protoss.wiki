@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.9.9__  
+
+- `auto-complete` of `Object` methods  
+
 __v1.9.8__  
 
 - `auto-complete` of `DataView` and `TypedArray` methods  
