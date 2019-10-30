@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.9.8__  
+
+- `auto-complete` of `DataView` and `TypedArray` methods  
+- `auto-complete` sorter bubbles up exact matches of prefix and length  
+
 __v1.9.7__  
 
 - `autocomplete-providers` source optimization  
