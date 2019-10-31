@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.10.0__  
+
+- `F8` resolve token attempts additional `json` descriptor cases  
+
 __v1.9.9__  
 
 - `auto-complete` of `Object` methods  
