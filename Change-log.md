@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.11.0__  
+
+- bump minor  
+- adhoc descriptor readers  
+
 __v1.10.0__  
 
 - `F8` resolve token attempts additional `json` descriptor cases  
