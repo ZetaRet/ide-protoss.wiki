@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.11.1__  
+
+- `auto-complete` sorter is activated only by word match  
+
 __v1.11.0__  
 
 - bump minor  
