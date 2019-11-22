@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.12.0__  
+
+- `include auto-complete types` setting added  
+- ProtoSS classes as fully qualified name appearance in `auto-complete`  
+
 __v1.11.1__  
 
 - `auto-complete` sorter is activated only by word match  
