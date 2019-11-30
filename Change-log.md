@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.12.1__  
+
+- `metaKey` support of `MouseEvent.ctrlKey` combinations  
+
 __v1.12.0__  
 
 - `include auto-complete types` setting added  
