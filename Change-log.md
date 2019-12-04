@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.12.2__  
+
+- support of `multiviews` in `F8` resolve file token without extension, check current editor extension, `protossdox.json` ext list or first directory matched file  
+
 __v1.12.1__  
 
 - `metaKey` support of `MouseEvent.ctrlKey` combinations  
