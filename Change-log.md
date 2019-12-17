@@ -1,5 +1,11 @@
 ## Change log:  
 
+__v1.13.0__  
+
+- `CSS` auto-complete service provider as setting in Grammar [`CSS`, `HTML`, `JavaScript`, `TypeScript`]  
+- File and Token timeout settings added  
+- settings reordered  
+
 __v1.12.3__  
 
 - `Use Multiviews` setting added  
