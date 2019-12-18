@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.13.2__  
+
+- optimize `CSS` auto-complete  
+
 __v1.13.1__  
 
 - `auto-complete` service uses `Map` objects in merged dictionary to allow same word from another provider  
