@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.13.1__  
+
+- `auto-complete` service uses `Map` objects in merged dictionary to allow same word from another provider  
+- `CSS` auto-complete implements `Map` and keyword values  
+
 __v1.13.0__  
 
 - `CSS` auto-complete service provider as setting in Grammar [`CSS`, `HTML`, `JavaScript`, `TypeScript`]  
