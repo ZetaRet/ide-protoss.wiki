@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.13.3__  
+
+- group `CSS` auto-complete values of different keywords  
+
 __v1.13.2__  
 
 - optimize `CSS` auto-complete  
