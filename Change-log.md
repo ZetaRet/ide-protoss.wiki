@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.13.5__  
+
+- separate functions, pseudo-classes/elements, keywords and values in `CSS` auto-complete service provider  
+
 __v1.13.4__  
 
 - update `README.md`  
