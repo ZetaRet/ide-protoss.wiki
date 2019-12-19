@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.13.4__  
+
+- update `README.md`  
+- open ProtoSS settings view from panel button  
+
 __v1.13.3__  
 
 - group `CSS` auto-complete values of different keywords  
