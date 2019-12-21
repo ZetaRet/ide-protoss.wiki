@@ -62,4 +62,4 @@ __v1.10.0__
 
 - `F8` resolve token attempts additional `json` descriptor cases  
 
-[__Changes upto v1.10.0__](../Change-log,-1.0-to-1.10)  
+[__Changes upto v1.10.0__](./Change-log,-1.0-to-1.10)  
