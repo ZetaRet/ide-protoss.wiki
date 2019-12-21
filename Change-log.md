@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.14.0__  
+
+- optimize source  
+
 __v1.13.5__  
 
 - separate functions, pseudo-classes/elements, keywords and values in `CSS` auto-complete service provider  
