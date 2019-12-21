@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.14.1__  
+
+- `auto-complete` sorting respects word length, shorter words appear first  
+
 __v1.14.0__  
 
 - optimize source  
