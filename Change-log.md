@@ -1,5 +1,11 @@
 ## Change log:  
 
+__v1.14.4__  
+
+- `HTML` auto-complete service provider as setting in Grammar [`HTML`, `JavaScript`, `TypeScript`]  
+- basic auto-complete uses lower case for all words and sorting  
+- optimize `auto-complete`  
+
 __v1.14.3__  
 
 - file/directory listing in `auto-complete` uses sorting algorithm  
