@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.14.7__  
+
+- add `Canvas API` to `auto-complete` of `HTML`  
+
 __v1.14.6__  
 
 - update texts and classes in `auto-complete` of `CSS` and `HTML`  
