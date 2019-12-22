@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.15.0__  
+
+- add `version` and `license` support of `protossdox.json` view  
+
 __v1.14.7__  
 
 - add `Canvas API` to `auto-complete` of `HTML`  
