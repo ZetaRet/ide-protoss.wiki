@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.14.3__  
+
+- file/directory listing in `auto-complete` uses sorting algorithm  
+
 __v1.14.2__  
 
 - `auto-complete` sorting setting  
