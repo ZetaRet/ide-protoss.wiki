@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.14.5__  
+
+- updated `README.md`  
+- load auto-complete dictionaries at once  
+
 __v1.14.4__  
 
 - `HTML` auto-complete service provider as setting in Grammar [`HTML`, `JavaScript`, `TypeScript`]  
