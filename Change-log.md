@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.15.2__  
+
+- optimize markers  
+- add marker trim setting  
+
 __v1.15.1__  
 
 - required atom version is `1.40` now to reflect on new `Electron`  
