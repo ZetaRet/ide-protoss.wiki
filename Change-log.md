@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.15.6__  
+
+- optimize markers  
+- search range of additional occurrences setting  
+
 __v1.15.5__  
 
 - find additional markers setting  
