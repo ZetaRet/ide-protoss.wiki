@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.15.3__  
+
+- add marker zero opacity of background and border  
+- add border style setting [solid, dashed, dotted]  
+
 __v1.15.2__  
 
 - optimize markers  
