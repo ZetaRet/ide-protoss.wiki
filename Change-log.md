@@ -1,5 +1,11 @@
 ## Change log:  
 
+__v1.15.1__  
+
+- required atom version is `1.40` now to reflect on new `Electron`  
+- async loading of `auto-complete` data and dictionaries to improve package load time  
+- `Marker Styles` introduced in settings, based on `Atom` Decoration/DisplayMarker API  
+
 __v1.15.0__  
 
 - add `version` and `license` support of `protossdox.json` view  
