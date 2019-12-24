@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.15.4__  
+
+- changes are taken from the `TextEditor.buffer`  
+
 __v1.15.3__  
 
 - add marker zero opacity of background and border  
