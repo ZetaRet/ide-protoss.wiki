@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.15.5__  
+
+- find additional markers setting  
+
 __v1.15.4__  
 
 - changes are taken from the `TextEditor.buffer`  
