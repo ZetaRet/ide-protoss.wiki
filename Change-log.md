@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.15.7__  
+
+- skip punctuation in marker search setting  
+
 __v1.15.6__  
 
 - optimize markers  
