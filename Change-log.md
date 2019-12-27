@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.16.1__  
+
+- add `imports` to `readers` and descriptor info  
+- add `ms` in `auto-async tokens` setting  
+
 __v1.16.0__  
 
 - optimize source  
