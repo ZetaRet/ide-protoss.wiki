@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.16.0__  
+
+- optimize source  
+- `Breadcrumbs Options` in settings  
+
 __v1.15.7__  
 
 - skip punctuation in marker search setting  
