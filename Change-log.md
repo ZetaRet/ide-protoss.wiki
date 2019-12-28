@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.16.2__  
+
+- change `defaultData` in module to function  
+- optimize `readers` tooltips  
+
 __v1.16.1__  
 
 - add `imports` to `readers` and descriptor info  
