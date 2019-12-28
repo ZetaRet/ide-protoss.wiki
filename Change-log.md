@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.16.3__  
+
+- browse breadcrumbs folder in UI by `CLICK` on path segment, `SHIFT + CLICK` will open file/folder in shell explorer  
+
 __v1.16.2__  
 
 - change `defaultData` in module to function  
