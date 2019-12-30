@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.16.6__  
+
+- add hover `title` to `breadcrumbs` browse  
+
 __v1.16.5__  
 
 - `panel` is completely hidden on `breadcrumbs` `no/auto` setting  
