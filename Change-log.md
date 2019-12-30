@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.16.7__  
+
+- add icons to `breadcrumbs` browse UI, bind to `Breadcrumbs Options` Icons setting  
+
 __v1.16.6__  
 
 - add hover `title` to `breadcrumbs` browse  
