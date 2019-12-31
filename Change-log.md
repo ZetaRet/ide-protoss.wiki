@@ -1,5 +1,11 @@
 ## Change log:  
 
+__v1.17.0__  
+
+- `Options of Auto-completion` in settings  
+- use method snippets of `JSON` descriptors  
+- change suggestion priority of `auto-complete` service providers  
+
 __v1.16.7__  
 
 - add icons to `breadcrumbs` browse UI, bind to `Breadcrumbs Options` Icons setting  
