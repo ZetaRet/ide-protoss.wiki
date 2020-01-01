@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.17.2__  
+
+- `Word Provider` auto-complete service + settings  
+
 __v1.17.1__  
 
 - `Enable File Provider` setting  
