@@ -1,5 +1,11 @@
 ## Change log:  
 
+__v1.17.1__  
+
+- `Enable File Provider` setting  
+- `Enable Basic Provider` setting  
+- `Enable Async Provider` setting  
+
 __v1.17.0__  
 
 - `Options of Auto-completion` in settings  
