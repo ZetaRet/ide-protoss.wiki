@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.17.3__  
+
+- add `Event` classes in `autocomplete-html`  
+- separate `File/Module` and `Folder` in `File Provider` auto-completion  
+
 __v1.17.2__  
 
 - `Word Provider` auto-complete service + settings  
