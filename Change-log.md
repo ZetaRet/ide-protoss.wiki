@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.17.4__  
+
+- add `Merger Provider` to `auto-completion` service  
+
 __v1.17.3__  
 
 - add `Event` classes in `autocomplete-html`  
