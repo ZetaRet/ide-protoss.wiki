@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.17.5__  
+
+- update extraction in `autocomplete-html`  
+- add `prototype chain` in `autocomplete-html` of extracted classes  
+
 __v1.17.4__  
 
 - add `Merger Provider` to `auto-completion` service  
