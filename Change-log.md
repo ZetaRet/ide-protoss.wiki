@@ -2,7 +2,7 @@
 
 __v1.17.6__  
 
-- clean tag quotes of `autocomplete` descriptions, creating French glyph effects  
+- remove accent symbols of `autocomplete` descriptions, producing glyph effects  
 - add more HTML classes in extraction   
 
 __v1.17.5__  
