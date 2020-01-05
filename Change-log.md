@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.17.6__  
+
+- clean tag quotes of `autocomplete` descriptions, creating French glyph effects  
+- add more HTML classes in extraction   
+
 __v1.17.5__  
 
 - update extraction in `autocomplete-html`  
