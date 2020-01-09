@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.18.0__  
+
+- optimize `FileProvider`  
+- optimize `Breadcrumbs`  
+
 __v1.17.6__  
 
 - remove accent symbols of `autocomplete` descriptions, producing glyph effects  
