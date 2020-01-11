@@ -1,5 +1,13 @@
 ## Change log:  
 
+__v1.19.0__  
+
+- update `README.md`  
+- `Word RegExp Options` added to settings  
+- read prefix based on `RegExp` configuration in `Word Provider`  
+- `Merger Provider` with `Word Provider` uses `Word Prefix` configuration  
+- sorting escapes first special character, instead of regular expression non-word  
+
 __v1.18.0__  
 
 - optimize `FileProvider`  
