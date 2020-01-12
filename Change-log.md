@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.19.2__  
+
+- remove `whitespace` from custom Unicode range of `Word RegExp Options`  
+
 __v1.19.1__  
 
 - update `package.json` description  
