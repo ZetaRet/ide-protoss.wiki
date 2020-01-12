@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.19.1__  
+
+- update `package.json` description  
+
 __v1.19.0__  
 
 - update `README.md`  
