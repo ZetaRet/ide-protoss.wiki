@@ -81,4 +81,14 @@ File and Directory listing:
 ![Auto-complete file](https://raw.githubusercontent.com/ZetaRet/atom.io-packages/master/images/autocomplete_file_dir.png)  
 ProtoSS hierarchy based on JSON descriptors, properties/methods, inherits/imports:
 ![Auto-complete supername](https://github.com/ZetaRet/atom.io-packages/blob/master/images/autocomplete_search_supername.png)  
+Merger Provider:  
 ![Auto-complete merger](https://raw.githubusercontent.com/ZetaRet/atom.io-packages/master/images/autocomplete/merger_provider.png)  
+Auto-complete Options:  
+![Auto-complete Options](https://github.com/ZetaRet/atom.io-packages/blob/master/images/autocomplete/word_autocomplete_options.png)  
+Word Options:  
+![Word Options](https://raw.githubusercontent.com/ZetaRet/atom.io-packages/master/images/autocomplete/word_options.png)  
+
+Breadcrumbs Options:  
+![Breadcrumbs Options](https://raw.githubusercontent.com/ZetaRet/atom.io-packages/master/images/breadcrumbs_ui/material_theme_protoss_breadcrumbs.png)  
+Marker Styles:  
+![Marker Styles](https://raw.githubusercontent.com/ZetaRet/atom.io-packages/master/images/marker_styles/marker_styles_shot.png)  
