@@ -1,5 +1,11 @@
 ## Change log:  
 
+__v1.20.0__  
+
+- optimize `Info` at `ProtoSS Panel`  
+- add `package` icon to `imports`  
+- update UI of properties, methods, imports  
+
 __v1.19.2__  
 
 - remove `whitespace` from custom Unicode range of `Word RegExp Options`  
