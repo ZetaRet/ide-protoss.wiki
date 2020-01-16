@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.20.1__  
+
+- add to `snippets.cson` ProtoSS Class Package template  
+
 __v1.20.0__  
 
 - optimize `Info` at `ProtoSS Panel`  
