@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.20.3__  
+
+- check prefix against `noSortChars` in all `autocomplete` providers  
+
 __v1.20.2__  
 
 - add to `snippets.cson` strict Class/Extends structure as ProtoSS Package template  
