@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.20.2__  
+
+- add to `snippets.cson` strict Class/Extends structure as ProtoSS Package template  
+- update `autocomplete` dollyData types  
+
 __v1.20.1__  
 
 - add to `snippets.cson` ProtoSS Class Package template  
