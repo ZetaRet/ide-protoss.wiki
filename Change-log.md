@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.20.4__  
+
+- add to `snippets.cson` async/promised methods and await const  
+
 __v1.20.3__  
 
 - check prefix against `noSortChars` in all `autocomplete` providers  
