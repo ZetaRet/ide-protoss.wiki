@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.20.5__  
+
+- update `snippets.cson` to include default name in template tab stops  
+- add to `snippets.cson` reference capsule using `AccessAttribute` and ProtoSS Package Class  
+
 __v1.20.4__  
 
 - add to `snippets.cson` async/promised methods and await const  
