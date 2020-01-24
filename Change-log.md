@@ -1,5 +1,11 @@
 ## Change log:  
 
+__v1.20.6__  
+
+- capitalize `prefix` in `snippets.cson`  
+- add `AccessAttribute` CRUD and Get/Use snippets  
+- add `Promise.all` method to snippets  
+
 __v1.20.5__  
 
 - update `snippets.cson` to include default name in template tab stops  
