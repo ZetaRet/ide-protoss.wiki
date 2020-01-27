@@ -1,5 +1,11 @@
 ## Change log:  
 
+__v1.20.7__  
+
+- format `snippets.cson` ProtoSS Package  
+- add to `snippets.cson` abstract/interface  
+- add to `snippets.cson` ProtoSS extension static header methods headerImplement/headerSuper/headerSuperList  
+
 __v1.20.6__  
 
 - capitalize `prefix` in `snippets.cson`  
