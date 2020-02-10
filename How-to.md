@@ -73,6 +73,13 @@ If you enforce specific grammar for tokenization purposes from `ProtoSS settings
 
 ### Auto-complete:  
 
+Requires `Autocomplete Plus` package enabled. Recommended settings:  
+- disable `Include Completions From All Buffers`, if you are planning to use `ProtoSS Word`  
+- set `Minimum Word Length` to great value i.e. `100`, if you do not want default word suggestion along with `ProtoSS Word` or uncheck `Enable Built-In Provider`  
+- add `-` slash in `Extra Word Characters`  
+- enable `Consume suggestion text following the cursor` and `Automatically Confirm Single Suggestion`  
+- disable `Alternate Scoring` and `Locality Bonus`, to improve performance as they are not used in `ProtoSS` autocompletion  
+
 Fuzzy search implemented by default, JavaScript/TypeScript/HTML reserved words/global functions/native classes suggestions:  
 ![Auto-complete search](https://raw.githubusercontent.com/ZetaRet/atom.io-packages/master/images/autocomplete_search.png)  
 
