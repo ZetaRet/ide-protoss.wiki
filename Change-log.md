@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.21.0__  
+
+- account word match in `Word Provider` autocomplete service, add setting  
+
 __v1.20.7__  
 
 - format `snippets.cson` ProtoSS Package  
