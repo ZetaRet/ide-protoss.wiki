@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.21.1__  
+
+- optimize account of word match  
+
 __v1.21.0__  
 
 - account word match in `Word Provider` autocomplete service, add setting  
