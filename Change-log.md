@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.21.2__  
+
+- `SHIFT + Click` on `JSON` descriptor button will copy `Supername` to `Clipboard`  
+
 __v1.21.1__  
 
 - optimize account of word match  
