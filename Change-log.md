@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.21.3__  
+
+- add to `snippets.cson` initialization example of `RequireSupername`  
+- add to `snippets.cson` import module variations  
+
 __v1.21.2__  
 
 - `SHIFT + Click` on `JSON` descriptor button will copy `Supername` to `Clipboard`  
