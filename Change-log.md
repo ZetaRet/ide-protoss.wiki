@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.21.4__  
+
+- add to `snippets.cson` template of `module.exports`  
+- update `RequireSupername` snippet  
+
 __v1.21.3__  
 
 - add to `snippets.cson` initialization example of `RequireSupername`  
