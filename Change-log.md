@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.21.5__  
+
+- add to `snippets.cson` ProtoSS Server module templates  
+
 __v1.21.4__  
 
 - add to `snippets.cson` template of `module.exports`  
