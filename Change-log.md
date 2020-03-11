@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.22.0__  
+
+- check scanned files in `ExternalUtil` by `fs.Stats`  
+- try resolve token by module folder index  
+
 __v1.21.5__  
 
 - add to `snippets.cson` ProtoSS Server module templates  
