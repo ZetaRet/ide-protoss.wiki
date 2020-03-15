@@ -7,7 +7,7 @@
 `new` - return always new instance of the same object constructor, can be identified by constructor supername, use to chain subtypes  
 `any` - in ProtoSS architecture is equal to Object type, can be null or undefined, and can create an error if set to a strict type  
 
-## Special Initial Values  
+## Special Property Values  
 
 `any.class::definition` - usually refers to the constructor supername, can be null, same instance of this or new instance inheriting type  
 `this` - usually constructor sets circular reference to current object instance, use instance constructor supername to differ  
