@@ -5,14 +5,15 @@
 `any.class::definition` - usually refers to the constructor supername of the return type, can be null, same instance of this or new instance inheriting type  
 `this` - return always same object, can be identified by constructor supername, use to chain subtypes  
 `new` - return always new instance of the same object constructor, can be identified by constructor supername, use to chain subtypes  
-`any` - in ProtoSS architecture is equal to Object type, can be null or undefined, and can create an error if set to a strict type, implementation comes from special setter method with interface type  
+`any` - in ProtoSS architecture is equal to Object type, can be null or undefined, and can create an error if set to a strict type  
 
 ## Special Initial Values  
 
 `any.class::definition` - usually refers to the constructor supername, can be null, same instance of this or new instance inheriting type  
 `this` - usually constructor sets circular reference to current object instance, use instance constructor supername to differ  
 `new` - constructor creates new instance of the type as property  
-now - constructor sets current timestamp to property, can be Number or String  
+`any` - in ProtoSS architecture is equal to Object type, can be null or undefined, and can create an error if set to a strict type, implementation comes from special setter method with interface type  
+`now` - constructor sets current timestamp to property, can be Number or String  
 `getter` - property type is defined as getter  
 `setter` - property type is defined as setter  
 `init` - property value is set once upon initialization of module or external method or wrapper function of the class  
