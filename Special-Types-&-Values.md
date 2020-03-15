@@ -9,7 +9,7 @@
 
 ## Special Property Values  
 
-`any.class::definition` - usually refers to the constructor supername, can be null, same instance of this or new instance inheriting type  
+`any.class.definition` - usually refers to the constructor supername, can be null, same instance of this or new instance inheriting type, ProtoSS module constructor to create instances  
 `this` - usually constructor sets circular reference to current object instance, use instance constructor supername to differ  
 `new` - constructor creates new instance of the type as property  
 `any` - in ProtoSS architecture is equal to Object type, can be null or undefined, and can create an error if set to a strict type, implementation comes from special setter method with interface type  
