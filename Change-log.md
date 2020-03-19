@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.22.1__  
+
+- add `Promise` templates to `snippets.cson`  
+- add `TypeScript` source to `snippets.cson`  
+
 __v1.22.0__  
 
 - check scanned files in `ExternalUtil` by `fs.Stats`  
