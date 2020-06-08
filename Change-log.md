@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.22.2__  
+
+- `protossdox.json` UI access changed  
+- build project tooltip appears on `CLICK` as fully qualified component, lists all projects and adds access to them  
+
 __v1.22.1__  
 
 - add `Promise` templates to `snippets.cson`  
