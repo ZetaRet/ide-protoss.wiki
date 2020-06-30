@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.22.3__  
+
+- add `Terminate Build Project` command  
+
 __v1.22.2__  
 
 - `protossdox.json` UI access changed  
