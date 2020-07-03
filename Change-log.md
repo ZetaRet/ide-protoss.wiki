@@ -1,5 +1,11 @@
 ## Change log:  
 
+__v1.22.4__  
+
+- reorder context & packages menu  
+- add `writers` to `lib` folder  
+- `ALT + Click` on JSON Descriptor outputs `TypeScript` namespace and interface declaration in `Clipboard`  
+
 __v1.22.3__  
 
 - add `Terminate Build Project` command  
