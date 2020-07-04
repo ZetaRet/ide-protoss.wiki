@@ -99,3 +99,17 @@ Breadcrumbs Options:
 ![Breadcrumbs Options](https://raw.githubusercontent.com/ZetaRet/atom.io-packages/master/images/breadcrumbs_ui/material_theme_protoss_breadcrumbs.png)  
 Marker Styles:  
 ![Marker Styles](https://raw.githubusercontent.com/ZetaRet/atom.io-packages/master/images/marker_styles/marker_styles_shot.png)  
+
+### TypeScript Export:  
+
+Generated JSON Descriptors output `*.d.ts` declaration with namespace and interface for `VSCode` use of ProtoSS or other alike libraries.  
+Public, private and protected properties and methods, including constructor as `new` will build the interface body including multityping.  
+Project `protossdox.json` enumerates additional conversion of types unknown to TypeScript, i.e. slash namespace `/interfaces.IEvent`, such namespace browses the namespace upwards as directory. ProtoSS can generate interfaces and abstracts at real time, including diamond inheritance, additional configuration is required to be supported as declaration, and JSON configuration of the interface/abstract supported.  
+
+Future development of the feature:  
+- configure `Array<T>` templates per JSON descriptor, key/name to argument key, templates may be multiple  
+- `protossdox.json` enumerates additional type conversion alike `String` -> `string`  
+- additional UI in Atom to batch folders and projects, and write declaration in `node_modules/@types/project` folder per class name maintaining namespace scope  
+- automatic build of `index.d.ts` in `@types/project` folder importing all other classes  
+- `protossdox.json` scripts to run in Atom and absorb converted descriptors to declarations  
+- automatic build of `index.ts` and `index.js` files per module, to test interfaces, namespace, imports, instances  
