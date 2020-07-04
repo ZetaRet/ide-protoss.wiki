@@ -4,6 +4,7 @@ __v1.22.5__
 
 - add commands of `MouseEvent` based functionality of JSON Descriptor - `cmdsupername`, `cmdts`  
 - optimize `TypeScript` auto-declaration  
+- update `README.md`  
 
 __v1.22.4__  
 
