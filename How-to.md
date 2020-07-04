@@ -113,3 +113,4 @@ Future development of the feature:
 - automatic build of `index.d.ts` in `@types/project` folder importing all other classes  
 - `protossdox.json` scripts to run in Atom and absorb converted descriptors to declarations  
 - automatic build of `index.ts` and `index.js` files per module, to test interfaces, namespace, imports, instances  
+- extends of interface  
