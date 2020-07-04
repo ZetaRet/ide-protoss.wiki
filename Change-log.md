@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.22.5__  
+
+- add commands of `MouseEvent` based functionality of JSON Descriptor - `cmdsupername`, `cmdts`  
+- optimize `TypeScript` auto-declaration  
+
 __v1.22.4__  
 
 - reorder context & packages menu  
