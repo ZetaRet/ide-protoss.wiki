@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.22.6__  
+
+- add `CTOR` and `Static` to `TypeScript` export  
+
 __v1.22.5__  
 
 - add commands of `MouseEvent` based functionality of JSON Descriptor - `cmdsupername`, `cmdts`  
