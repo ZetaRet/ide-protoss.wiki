@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.22.7__  
+
+- optimize source in `writers.js`  
+- convert some `<` and `>` to html encoded in properties and methods popups  
+
 __v1.22.6__  
 
 - add `CTOR` and `Static` to `TypeScript` export  
