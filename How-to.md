@@ -46,8 +46,6 @@ var mod = require(appjson.indexPath || './../protoss-nodejs-basic/index.js');
 ```
 
 - `resolve supername` based on ProtoSS project descriptors and package namespace  
-- `open declaration` is __pending__, based on file scope definitions  
-- `resolve graph` is __pending__, based on computed hierarchy, detected modules and instances  
 
 ### JSON data format export of file tokens:  
 1. Open __ide-protoss__ settings  
@@ -86,7 +84,7 @@ Fuzzy search implemented by default, JavaScript/TypeScript/HTML reserved words/g
 ![Auto-complete word](https://github.com/ZetaRet/atom.io-packages/blob/master/images/autocomplete_word.png)  
 File and Directory listing:  
 ![Auto-complete file](https://raw.githubusercontent.com/ZetaRet/atom.io-packages/master/images/autocomplete_file_dir.png)  
-ProtoSS hierarchy based on JSON descriptors, properties/methods, inherits/imports:
+ProtoSS hierarchy based on JSON descriptors, properties/methods, inherits/imports:  
 ![Auto-complete supername](https://github.com/ZetaRet/atom.io-packages/blob/master/images/autocomplete_search_supername.png)  
 Merger Provider:  
 ![Auto-complete merger](https://raw.githubusercontent.com/ZetaRet/atom.io-packages/master/images/autocomplete/merger_provider.png)  
