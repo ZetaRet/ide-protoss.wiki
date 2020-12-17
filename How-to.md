@@ -81,15 +81,15 @@ Requires `Autocomplete Plus` package enabled. Recommended settings:
 Fuzzy search implemented by default, JavaScript/TypeScript/HTML reserved words/global functions/native classes suggestions:  
 ![Auto-complete search](https://raw.githubusercontent.com/ZetaRet/atom.io-packages/master/images/autocomplete_search.png)  
 
-![Auto-complete word](https://github.com/ZetaRet/atom.io-packages/blob/master/images/autocomplete_word.png)  
+![Auto-complete word](https://raw.githubusercontent.com/ZetaRet/atom.io-packages/master/images/autocomplete_word.png)  
 File and Directory listing:  
 ![Auto-complete file](https://raw.githubusercontent.com/ZetaRet/atom.io-packages/master/images/autocomplete_file_dir.png)  
 ProtoSS hierarchy based on JSON descriptors, properties/methods, inherits/imports:  
-![Auto-complete supername](https://github.com/ZetaRet/atom.io-packages/blob/master/images/autocomplete_search_supername.png)  
+![Auto-complete supername](https://raw.githubusercontent.com/ZetaRet/atom.io-packages/master/images/autocomplete_search_supername.png)  
 Merger Provider:  
 ![Auto-complete merger](https://raw.githubusercontent.com/ZetaRet/atom.io-packages/master/images/autocomplete/merger_provider.png)  
 Auto-complete Options:  
-![Auto-complete Options](https://github.com/ZetaRet/atom.io-packages/blob/master/images/autocomplete/word_autocomplete_options.png)  
+![Auto-complete Options](https://raw.githubusercontent.com/ZetaRet/atom.io-packages/master/images/autocomplete/word_autocomplete_options.png)  
 Word Options:  
 ![Word Options](https://raw.githubusercontent.com/ZetaRet/atom.io-packages/master/images/autocomplete/word_options.png)  
 
