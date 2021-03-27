@@ -1,5 +1,11 @@
 ## Change log:  
 
+__v1.23.8__  
+
+- `Async Options` setting added  
+- `retoken` command changed to async method  
+- `stopasync` command added to stop all asynchronous operations  
+
 __v1.22.7__  
 
 - optimize source in `writers.js`  
