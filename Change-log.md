@@ -1,6 +1,10 @@
 ## Change log:  
 
-__v1.23.8__  
+__v1.23.1__  
+
+- `process` and `refresh` time of tokenize line separated in `Async Options` setting  
+
+__v1.23.0__  
 
 - `Async Options` setting added  
 - `retoken` command changed to async method  
