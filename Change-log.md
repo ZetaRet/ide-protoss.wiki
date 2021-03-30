@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.23.2__  
+
+- `Footer Options` setting added  
+- footer panel added with visibility and priority setting  
+
 __v1.23.1__  
 
 - `process` and `refresh` time of tokenize line separated in `Async Options` setting  
