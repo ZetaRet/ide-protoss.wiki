@@ -1,5 +1,11 @@
 ## Change log:  
 
+__v1.23.3__  
+
+- add `emitter` to `tokenize` service  
+- optimize `observers` and `tokenization` slightly  
+- emit status of token processor in footer terminal  
+
 __v1.23.2__  
 
 - `Footer Options` setting added  
