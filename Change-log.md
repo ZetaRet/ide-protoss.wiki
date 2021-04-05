@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.24.0__  
+
+- `exefile` command added  
+- `Exe Options` setting added  
+
 __v1.23.3__  
 
 - add `emitter` to `tokenize` service  
