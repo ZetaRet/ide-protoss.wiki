@@ -1,5 +1,11 @@
 ## Change log:  
 
+__v1.24.2__  
+
+- `Process Kill Signal` setting added  
+- `Process Create Method` setting added  
+- optimization of `SIGINT` and `EXECFILE` creation and kill process  
+
 __v1.24.1__  
 
 - `exekill` command added  
