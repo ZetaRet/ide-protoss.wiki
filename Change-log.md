@@ -1,5 +1,11 @@
 ## Change log:  
 
+__v1.24.1__  
+
+- `exekill` command added  
+- add push notifications of exe commands  
+- implement priority buffer of exe `ChildProcess` for future use  
+
 __v1.24.0__  
 
 - `exefile` command added  
