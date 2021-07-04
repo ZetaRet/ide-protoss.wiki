@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v2.1.1__  
+
+- add current marker index to footer  
+
 __v2.1.0__  
 
 - initiate JSON cache  
