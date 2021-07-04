@@ -1,5 +1,11 @@
 ## Change log:  
 
+__v2.1.0__  
+
+- initiate JSON cache  
+- modify project icon settings  
+- add marker counter in footer  
+
 __v2.0.0__  
 
 - bump `major` version  
