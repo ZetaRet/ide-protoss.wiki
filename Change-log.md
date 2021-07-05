@@ -1,5 +1,11 @@
 ## Change log:  
 
+__v2.1.2__  
+
+- detect scripts in `protossdox.json`  
+- add access of `private` and `protected` to `TypeScript` export  
+- output in new file `.d.ts` clipboard of `TypeScript` export  
+
 __v2.1.1__  
 
 - add current marker index to footer  
