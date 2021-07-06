@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v2.1.4__  
+
+- add `clear cache` command and method  
+- add `Import` and `Export` Options to settings  
+
 __v2.1.3__  
 
 - async options added of inheritance and imports descriptor loader  
