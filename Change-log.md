@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v2.1.3__  
+
+- async options added of inheritance and imports descriptor loader  
+
 __v2.1.2__  
 
 - detect scripts in `protossdox.json`  
