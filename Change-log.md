@@ -1,5 +1,11 @@
 ## Change log:  
 
+__v2.2.0__  
+
+- add `SymbolUtil` to `lib`  
+- update `ruleStack` of tokens  
+- add `accessor` to `ExportOptions`  
+
 __v2.1.4__  
 
 - add `clear cache` command and method  
