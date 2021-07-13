@@ -1,5 +1,11 @@
 ## Change log:  
 
+__v2.2.1__  
+
+- optimize source  
+- add `ProcessUtil` to `lib`  
+- add `Process Data` to `Exe Options`  
+
 __v2.2.0__  
 
 - add `SymbolUtil` to `lib`  
