@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v2.2.2__  
+
+- stop editor process per file  
+
 __v2.2.1__  
 
 - optimize source  
