@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v2.2.3__  
+
+- auto open console in stdout data stream    
+- mark node process status in footer panel  
+
 __v2.2.2__  
 
 - stop editor process per file  
